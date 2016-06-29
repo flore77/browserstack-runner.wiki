@@ -47,7 +47,7 @@ TBD
 ## 5 - optional repo
 ### QUnit version 1.0.0
 
-Apparently `QUnit.config.modules` does not exists in this version and our [adapter](https://github.com/js-reporters/js-reporters/blob/f54516625df3109b836f47db8d838a9205882719/lib/adapters/QUnitAdapter.js#L62-L76) relies heavily on it. I checked the [change log](https://github.com/jquery/qunit/blob/master/History.md) of QUnit and the the first version in which I found something about it is 1.16.0, with `Core: Rename config.module to config.moduleFilter`, but I thing it is something different, because it is called `module` not `modules`. Also they are not expected to write something about it in the  `Change log`, because it `QUnit.config.modules` it something internal.
+Apparently `QUnit.config.modules` does not exists in this version and our [adapter](https://github.com/js-reporters/js-reporters/blob/f54516625df3109b836f47db8d838a9205882719/lib/adapters/QUnitAdapter.js#L62-L76) relies heavily on it. I checked the [change log](https://github.com/jquery/qunit/blob/master/History.md) of QUnit and the the first version in which I found something about it is 1.16.0, with `Core: Rename config.module to config.moduleFilter`, but I thing it is something different, because it is called `module` not `modules`. Also they are not expected to write something about it in the  `Change log`, because `QUnit.config.modules` it something internal.
 
 ### Solution
 
