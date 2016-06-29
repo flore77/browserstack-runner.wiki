@@ -54,7 +54,7 @@ Apparently `QUnit.config.modules` does not exists in this version and our [adapt
 TBD
 
 ## 6 - optional repo
-### Mocha 1.21.5
+### Mocha version 1.21.5
 TBD
 
 ### Solution
