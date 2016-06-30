@@ -64,7 +64,14 @@ TBD
 
 ## 6 - optional repo
 ### Mocha version 1.21.5
-TBD
+
+* Test file: `test/browser/large.html`
+* Number of tests: `62`
+* Number of passed tests: `60`
+* Number of failed tests: `2`
+* Other files - tests/passed/failed: index.html - 16/15/1, opts.html - 5/2/3
+
+Our adapter is working well, their adapter has o bug or something, for this file it returns 63 tests, of which 3 failed.
 
 ### Solution
 
