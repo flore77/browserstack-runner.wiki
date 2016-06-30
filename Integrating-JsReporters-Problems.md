@@ -20,7 +20,7 @@ TBD
 ### Mocha version 2.4.5
 
 * File: `test/browser/index.js`
-* Number of tests: `19`
+* Number of tests: `19`, it could be 22 or 23 ?!?
 * Number of passed tests: `18`
 * Number of failed: `5 (technically only 4, but one of them is displayed twice ?!?)`
 * Other files - tests/passed/failed: large.html - 62/60/2, opts.html - 5/2/3
