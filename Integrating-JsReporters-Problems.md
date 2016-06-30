@@ -19,10 +19,10 @@ TBD
 ## 2
 ### Mocha version 2.4.5
 
-File: test/browser/index.js
-Number of tests: 19
-Number of passed tests: 18
-Number of failed: 5 (technically only 4, but one of them is displayed twice ?!?)
+* File: `test/browser/index.js`
+* Number of tests: `19`
+* Number of passed tests: `18`
+* Number of failed: `5 (technically only 4, but one of them is displayed twice ?!?)`
 
 The problem is with `tests in which the done callback is called multiple times`, for this type of tests, Mocha emits on "test end" a passing test, but then when the done callback is called again, Mocha will fire only the `fail` event without firing again the "test end" event (which quite make sense).
 
