@@ -23,6 +23,7 @@ TBD
 * Number of tests: `19`
 * Number of passed tests: `18`
 * Number of failed: `5 (technically only 4, but one of them is displayed twice ?!?)`
+* Other files - tests/passed/failed: large.html - 62/60/2, opts.html - 5/2/3
 
 The problem is with `tests in which the done callback is called multiple times`, for this type of tests, Mocha emits on "test end" a passing test, but then when the done callback is called again, Mocha will fire only the `fail` event without firing again the "test end" event (which quite make sense).
 
