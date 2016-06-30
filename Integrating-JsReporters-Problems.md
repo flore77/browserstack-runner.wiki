@@ -19,7 +19,16 @@ TBD
 ## 2
 ### Mocha version 2.4.5
 
-TBD
+File: test/browser/index.js
+Number of tests: 19
+Number of passed tests: 18
+Number of failed: 5 (technically only 4, but one of them is displayed twice ?!?)
+
+The problem is with `tests in which the done callback is called multiple times`, for this type of tests, Mocha emits on "test end" a passing test, but then when the done callback is called again, Mocha will fire only the `fail` event without firing again the "test end" event (which quite make sense).
+
+So, Mocha's html reporter displays the tests as passing and then if the done cb is called again will display the same test as a failed test, so we will finish in the output with the same test 2 times.
+
+What is pretty weird, by calling also the Mocha's [default reporter](https://github.com/browserstack/browserstack-runner/blob/d14d04801fabb34bbd6a518fb6638b73356cdac5/lib/_patch/mocha-plugin.js#L26), and setting its [prototype](https://github.com/browserstack/browserstack-runner/blob/d14d04801fabb34bbd6a518fb6638b73356cdac5/lib/_patch/mocha-plugin.js#L70), by counting the tests emitted on "test end", the count is 23, and this seems ok-ish, what I mean there are all the test passed + failed, even a test has also passed as also failed.  
 
 ### Solution
 TBD
