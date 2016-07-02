@@ -33,7 +33,8 @@ So, Mocha's html reporter displays the tests as passing and then if the done cb 
 What is pretty weird, by calling also the Mocha's [default reporter](https://github.com/browserstack/browserstack-runner/blob/d14d04801fabb34bbd6a518fb6638b73356cdac5/lib/_patch/mocha-plugin.js#L26), and setting its [prototype](https://github.com/browserstack/browserstack-runner/blob/d14d04801fabb34bbd6a518fb6638b73356cdac5/lib/_patch/mocha-plugin.js#L70), by counting the tests emitted on "test end", the count is 23, and this seems ok-ish, what I mean there are all the test passed + failed, even a test has also passed as also failed.  
 
 ### Solution
-TBD
+
+JZ: Sounds like this testsuite is a mess and not representative of real testsuites? Can we work around that somehow? Or replace this suite with another using the same Mocha version?
 
 ## 3
 ### Spine version 1.6.2
