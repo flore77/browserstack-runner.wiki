@@ -14,7 +14,8 @@ This is happening, because their exists a test with:
 In order for our adapter to build the proper structure with nested modules, which names are separated through the delim `>`, so when we are [tokenizing](https://github.com/js-reporters/js-reporters/blob/f54516625df3109b836f47db8d838a9205882719/lib/adapters/QUnitAdapter.js#L92), we will end up with a wrong suite name, which will no [match](https://github.com/js-reporters/js-reporters/blob/f54516625df3109b836f47db8d838a9205882719/lib/adapters/QUnitAdapter.js#L109), so this suite (with all its test) will not be added in our recursive structure. 
 
 ### Solution
-TBD
+
+JZ: Use ` > ` (space in front and after) as the suite name splitting token, instead of just `>` (no spaces).
 
 ## 2
 ### Mocha version 2.4.5
