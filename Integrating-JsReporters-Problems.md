@@ -54,7 +54,8 @@ Test framework: Jasmine1
 JsReporters currently has no adapter for Jasmine1.
 
 ### Solution
-TBD
+
+JZ: Any idea how different Jasmine1 is? Could we expand our adapter to support Jasmine1? If that would be a lot of effort, can we find numbers for Jasmine1 usage? (from http://npm-stat.com/ or http://www.npm-stats.com/ ). If Jasmine1 isn't really used anymore, we could suggest to drop support for it, along with a README update to make it clear which framework versions are supported (something we should do anyway).
 
 ## 5 - optional repo
 ### QUnit version 1.0.0
