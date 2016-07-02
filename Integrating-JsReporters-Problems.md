@@ -64,7 +64,7 @@ Apparently `QUnit.config.modules` does not exists in this version and our [adapt
 
 ### Solution
 
-TBD
+JZ: We should not bother with QUnit 1.0.0 support. There's 1.x versions compatible with 1.0.0 testsuites that work fine with js-reporters. I suggest document which minimum QUnit version browserstack-runner (via js-reporters) can support and be done with it.
 
 ## 6 - optional repo
 ### Mocha version 1.21.5
@@ -79,4 +79,4 @@ Our adapter is working well, their adapter has o bug or something, for this file
 
 ### Solution
 
-TBD
+JZ: Can we adjust their "tests" to accept the correct output of the js-reporters adapter?
